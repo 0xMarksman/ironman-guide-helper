@@ -20,4 +20,7 @@ JAVA_HOME=$(/usr/libexec/java_home -v 23) ./gradlew run
 python3 tools/extract.py src/main/resources/com/ironmanguide/guide.json
 ```
 
-Guide content belongs to ironman.guide. Ask its author before publishing this to the Plugin Hub.
+## Credits
+
+All guide steps, notes and links come from [ironman.guide](https://ironman.guide) and belong to its author.
+This plugin only presents them inside RuneLite. Please support the original site.
