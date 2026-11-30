@@ -1,0 +1,6 @@
+ironman.guide
+
+The guide content in src/main/resources/com/ironmanguide/guide.json (step
+text, notes, locations, item lists and image links) comes from
+https://ironman.guide and belongs to its author. It is included with the
+author's permission and is not covered by this project's LICENSE.
